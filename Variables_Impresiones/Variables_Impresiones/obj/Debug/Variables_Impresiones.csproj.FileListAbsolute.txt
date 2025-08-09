@@ -1,0 +1,8 @@
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\bin\Debug\Variables_Impresiones.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\bin\Debug\Variables_Impresiones.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\bin\Debug\Variables_Impresiones.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\obj\Debug\Variables_Impresiones.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\obj\Debug\Variables_Impresiones.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\obj\Debug\Variables_Impresiones.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\obj\Debug\Variables_Impresiones.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Ejercicios de practica\Variables_Impresiones\Variables_Impresiones\obj\Debug\Variables_Impresiones.exe.config
